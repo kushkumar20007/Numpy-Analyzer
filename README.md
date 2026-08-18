@@ -55,7 +55,7 @@ Develop a NumPy Analyzer that integrates NumPy functionalities and Object-Orient
   
 ## 🎥🎞️ Video Demonstration
 
-[![Watch Video](https://img.shields.io/badge/🎥-Watch_Video-red?style=for-the-badge)]([video](https://drive.google.com/file/d/1xWp3Km9dBTnHLNat0hTaW6zeKMBTQbrj/view?usp=sharing))
+[![Watch Video](https://img.shields.io/badge/🎥-Watch_Video-red?style=for-the-badge)](https://drive.google.com/file/d/1ZcC4hjEX5zdBcxRT_-cPMxlmuEf7aUxM/view?usp=sharing)
 ---
 ## 🗂️ Suggested Project Structure
 
